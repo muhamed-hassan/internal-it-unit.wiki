@@ -6,7 +6,7 @@ Overview about [IT](https://en.wikipedia.org/wiki/Information_technology), [Hard
 
 * [Help Desk](https://en.wikipedia.org/wiki/Help_desk)
 
-* [System Admin](https://en.wikipedia.org/wiki/System_administrator) (windows based)
+* [System Admin](https://en.wikipedia.org/wiki/System_administrator) ([windows](https://en.wikipedia.org/wiki/Microsoft_Windows) based)
   - AD
     - Employees accounts management
   - Mail server
