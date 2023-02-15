@@ -9,6 +9,6 @@ Overview about [IT](https://en.wikipedia.org/wiki/Information_technology), [Hard
 * [System Admin](https://en.wikipedia.org/wiki/System_administrator) ([windows](https://en.wikipedia.org/wiki/Microsoft_Windows) based)
   - [AD](https://en.wikipedia.org/wiki/Active_Directory)
     - Employees accounts management
-  - [Mail server](https://en.wikipedia.org/wiki/Comparison_of_mail_servers)
+  - [Mail server](https://en.wikipedia.org/wiki/Microsoft_Exchange_Server)
 
 * [Network Engineer](https://en.wikipedia.org/wiki/Network_administrator) 
