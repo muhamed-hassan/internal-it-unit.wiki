@@ -4,11 +4,11 @@ Overview about [IT](https://en.wikipedia.org/wiki/Information_technology), [Hard
 
 # Construction of `Internal IT Unit`:
 
-* Help Desk
+* [Help Desk](https://en.wikipedia.org/wiki/Help_desk)
 
-* System Admin (windows based)
+* [System Admin](https://en.wikipedia.org/wiki/System_administrator) (windows based)
   - AD
     - Employees accounts management
   - Mail server
 
-* Network Engineer 
+* [Network Engineer](https://en.wikipedia.org/wiki/Network_administrator) 
