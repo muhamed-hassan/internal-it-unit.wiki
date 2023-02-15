@@ -1,3 +1,5 @@
+* [Mastering Microsoft Exchange Server](https://drive.google.com/file/d/1qrFEbUbM-lJZyuS9HCQsrU1hRr3eDqVC/view?usp=share_link)
+
 * [Mastering Active Directory for Windows Server](https://github.com/muhamed-hassan/internal-it-unit/files/10740962/Mastering.Active.Directory.for.Windows.Server.pdf)
 
 * [Active Directory](https://github.com/muhamed-hassan/internal-it-unit/files/10740971/Active.Directory.pdf)
