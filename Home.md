@@ -6,11 +6,11 @@ Overview about [IT](https://en.wikipedia.org/wiki/Information_technology), [Hard
 
 ### Required titles:
 
-* [Help Desk](https://en.wikipedia.org/wiki/Help_desk)
+* [Help Desk](https://en.wikipedia.org/wiki/Help_desk) 🎧 🔌 🔋 💻 🖨 🖥 ⌨ 🖱 🖲
 
 * [System Admin](https://en.wikipedia.org/wiki/System_administrator) ([windows](https://en.wikipedia.org/wiki/Microsoft_Windows) based)
   - [AD](https://en.wikipedia.org/wiki/Active_Directory)
     - Employees accounts management
-  - [Mail server](https://en.wikipedia.org/wiki/Microsoft_Exchange_Server)
+  - [Mail 📧 server](https://en.wikipedia.org/wiki/Microsoft_Exchange_Server)
 
 * [Network Engineer](https://en.wikipedia.org/wiki/Network_administrator) 
