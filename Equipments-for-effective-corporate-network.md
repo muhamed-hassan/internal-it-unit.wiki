@@ -1,6 +1,6 @@
-# Plan for wireless network:
+# Plan 📚 🏗 for wireless 📶 network:
 
-[Internet](https://en.wikipedia.org/wiki/Internet) flows from the [ISP](https://en.wikipedia.org/wiki/Internet_service_provider) ([Governmental](https://en.wikipedia.org/wiki/Government) Service) via a subscription.
+[Internet](https://en.wikipedia.org/wiki/Internet) flows from the [ISP](https://en.wikipedia.org/wiki/Internet_service_provider) 📡 ([Governmental](https://en.wikipedia.org/wiki/Government) Service) via a subscription.
 
 **|**
 
@@ -30,4 +30,4 @@
 
 **V**
 
-**`Connected Devices`** as Mail-Server, Employees-Laptops, Printers, and ... etc.
+**`Connected Devices`** as Mail-Server 📧, Employees-Laptops 💻, Printers 🖨, and ... etc.
