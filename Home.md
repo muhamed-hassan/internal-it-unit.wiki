@@ -6,11 +6,11 @@
 
 ### Required titles:
 
-* [Help Desk](https://en.wikipedia.org/wiki/Help_desk) 🎧 🔌 🔋 💻 🖨 🖥 ⌨ 🖱 🖲
+* (Junior | Senior) [Help Desk](https://en.wikipedia.org/wiki/Help_desk) 🎧 🔌 🔋 💻 🖨 🖥 ⌨ 🖱 🖲
 
-* [System Admin](https://en.wikipedia.org/wiki/System_administrator) ([windows](https://en.wikipedia.org/wiki/Microsoft_Windows) based)
+* (Junior | Senior) [System Admin](https://en.wikipedia.org/wiki/System_administrator) ([windows](https://en.wikipedia.org/wiki/Microsoft_Windows) based)
   - [AD](https://en.wikipedia.org/wiki/Active_Directory)
     - Employees accounts management
   - [Mail 📧 server](https://en.wikipedia.org/wiki/Microsoft_Exchange_Server)
 
-* [Network Engineer](https://en.wikipedia.org/wiki/Network_administrator) 
+* (Junior | Senior) [Network Engineer](https://en.wikipedia.org/wiki/Network_administrator) 
