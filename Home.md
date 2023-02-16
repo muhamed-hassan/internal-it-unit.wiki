@@ -2,7 +2,7 @@
 
 Hardware can be bought from the [information technology malls](https://github.com/muhamed-hassan/internal-it-unit/wiki/Information-Technology-MALL) locally. Regardless of your payment plan as cash or installments over the long run according to your available budget.
 
-Use the `hardware-name` to select each item clearly along with its specs, then the required amount.
+Use the `hardware-name` to select each item clearly along with its specs, then the required quantity.
 
 ***
 
