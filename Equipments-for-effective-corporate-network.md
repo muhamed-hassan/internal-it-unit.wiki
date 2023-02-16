@@ -1,6 +1,6 @@
 # Plan for wireless network:
 
-[Internet](https://en.wikipedia.org/wiki/Internet)
+[Internet](https://en.wikipedia.org/wiki/Internet) flows from the [ISP](https://en.wikipedia.org/wiki/Internet_service_provider) ([Governmental](https://en.wikipedia.org/wiki/Government) Service) via a subscription.
 
 **|**
 
