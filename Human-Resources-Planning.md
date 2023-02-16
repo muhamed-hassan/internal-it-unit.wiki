@@ -1,1 +1,1 @@
-TODO
+### Followed Pattern: Human-Resource-Type > Human-Resource-Count
