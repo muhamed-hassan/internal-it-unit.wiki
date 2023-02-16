@@ -28,7 +28,7 @@
   * Consider points 🔵 to be covered and their intersection for good service 🔋 ✔ 💯 to [end users AKA employees](https://simple.wikipedia.org/wiki/Employee). 
   * Points 🔵 to be covered effectively can be inferred from the offices inside the building 🏢 of the [workplace](https://en.wikipedia.org/wiki/Workplace).
     - Just imagine those offices in the plane as [**Euclidean geometry**](https://en.wikipedia.org/wiki/Geometry#Euclidean_geometry) says.
-  * **Point** is defined as a place of where you can to put the access-point.
+  * **Point** is defined as a place of where you can put the access-point.
 
 **|**
 
