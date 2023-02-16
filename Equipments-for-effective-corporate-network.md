@@ -1,3 +1,7 @@
+**Joke 🤣:** Internet is N [Satellites](https://en.wikipedia.org/wiki/Satellite) 🛰 around the fucken globe 🌍 🌎 🌏 and 1 Internet Receiver 📡 per Country.
+
+***
+
 # [Sample plan 📚 🏗](https://en.wikipedia.org/wiki/Plan) for [wireless 📶 network](https://en.wikipedia.org/wiki/Wireless_network):
 
 [Internet](https://en.wikipedia.org/wiki/Internet) flows from the [ISP](https://en.wikipedia.org/wiki/Internet_service_provider) 📡 🛰 ([Governmental](https://en.wikipedia.org/wiki/Government) Service) via a [subscription 💰 💳](https://en.wikipedia.org/wiki/Subscription_business_model).
