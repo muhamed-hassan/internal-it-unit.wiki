@@ -21,7 +21,7 @@
 **V**
 
 **`N`** [Access Points](https://en.wikipedia.org/wiki/Wireless_access_point)
-  * Consider points to be covered and their intersection for good service to end users. 
+  * Consider points to be covered and their intersection for good service 🔋 ✔ 💯 to [end users AKA employees](https://simple.wikipedia.org/wiki/Employee). 
 
 **|**
 
