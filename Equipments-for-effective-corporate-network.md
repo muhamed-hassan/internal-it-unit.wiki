@@ -21,6 +21,7 @@
 **V**
 
 **`N`** [Access Points](https://en.wikipedia.org/wiki/Wireless_access_point)
+  * Consider points to be covered and their intersection for good service to end users. 
 
 **|**
 
