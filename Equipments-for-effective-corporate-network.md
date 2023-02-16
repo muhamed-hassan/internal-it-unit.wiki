@@ -1,6 +1,6 @@
 # Plan for wireless network:
 
-Internet
+[Internet](https://en.wikipedia.org/wiki/Internet)
 
 **|**
 
@@ -10,7 +10,7 @@ Internet
 
 **V**
 
-**`1`** Router
+**`1`** [Router](https://en.wikipedia.org/wiki/Router_(computing))
 
 **|**
 
@@ -20,7 +20,7 @@ Internet
 
 **V**
 
-**`N`** Access Points
+**`N`** [Access Points](https://en.wikipedia.org/wiki/Wireless_access_point)
 
 **|**
 
