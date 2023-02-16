@@ -1,6 +1,8 @@
 **Recommended** knowledge about [IT](https://en.wikipedia.org/wiki/Information_technology), [Hardware](https://en.wikipedia.org/wiki/Computer_hardware) and [Networks](https://en.wikipedia.org/wiki/Computer_network).
 
-Hardware can be bought from the [information technology malls 🏢](https://github.com/muhamed-hassan/internal-it-unit/wiki/Information-Technology-MALL) locally. Regardless of your payment plan as cash or installments over the long run according to your available budget.
+Hardware can be bought from the [information technology malls 🏢](https://github.com/muhamed-hassan/internal-it-unit/wiki/Information-Technology-MALL) locally. Regardless of your payment plan according to your available budget as:
+* cash or 
+* installments over the long run
 
 Use the `hardware-name` to select each item clearly along with its specs, then the required quantity.
 
