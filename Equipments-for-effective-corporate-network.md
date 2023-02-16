@@ -1,6 +1,6 @@
 # [Sample plan 📚 🏗](https://en.wikipedia.org/wiki/Plan) for [wireless 📶 network](https://en.wikipedia.org/wiki/Wireless_network):
 
-[Internet](https://en.wikipedia.org/wiki/Internet) flows from the [ISP](https://en.wikipedia.org/wiki/Internet_service_provider) 📡 ([Governmental](https://en.wikipedia.org/wiki/Government) Service) via a [subscription 💰 💳](https://en.wikipedia.org/wiki/Subscription_business_model).
+[Internet](https://en.wikipedia.org/wiki/Internet) flows from the [ISP](https://en.wikipedia.org/wiki/Internet_service_provider) 📡 🛰 ([Governmental](https://en.wikipedia.org/wiki/Government) Service) via a [subscription 💰 💳](https://en.wikipedia.org/wiki/Subscription_business_model).
 
 **|**
 
@@ -22,7 +22,7 @@
 
 **`N`** [Access Points](https://en.wikipedia.org/wiki/Wireless_access_point)
   * Consider points to be covered and their intersection for good service 🔋 ✔ 💯 to [end users AKA employees](https://simple.wikipedia.org/wiki/Employee). 
-  * Points to be covered effectively can be inferred from the offices inside the building of the workplace.
+  * Points to be covered effectively can be inferred from the offices inside the building 🏢 of the [workplace](https://en.wikipedia.org/wiki/Workplace).
     - Just imagine those offices in the plane as [**Euclidean geometry**](https://en.wikipedia.org/wiki/Geometry#Euclidean_geometry) says.
 
 **|**
