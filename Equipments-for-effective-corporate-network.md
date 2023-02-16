@@ -1,3 +1,5 @@
+# Plan for wireless network:
+
 Internet
 
 **|**
