@@ -1,4 +1,5 @@
 * Laptops
   - Specs is planned per title
+  - `Used ones` shall be sold as scrap
 
 * Earphones
