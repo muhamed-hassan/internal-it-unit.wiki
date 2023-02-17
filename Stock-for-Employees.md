@@ -1,5 +1,5 @@
-* Laptops
+* [Laptops 💻](https://en.wikipedia.org/wiki/Laptop) 
   - Specs is planned per title
   - `Used ones` shall be sold 💰 as [scrap](https://en.wikipedia.org/wiki/Scrap)
 
-* Earphones
+* [Earphones 🎧](https://en.wikipedia.org/wiki/Headphones#Ear-fitting_headphones)
