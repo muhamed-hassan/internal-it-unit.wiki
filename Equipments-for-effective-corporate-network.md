@@ -1,4 +1,4 @@
-**Joke 🤣:** Internet is N [Satellites](https://en.wikipedia.org/wiki/Satellite) 🛰 around the fucken globe 🌍 🌎 🌏 and 1 Internet Receiver 📡 per Country.
+**Joke 🤣:** Internet is N [Satellites](https://en.wikipedia.org/wiki/Satellite) 🛰 around the fucken [globe 🌍 🌎 🌏](https://en.wikipedia.org/wiki/Earth) and 1 Satellite Receiver 📡 per Country.
 
 ***
 
