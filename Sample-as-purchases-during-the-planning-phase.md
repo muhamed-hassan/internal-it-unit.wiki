@@ -2,6 +2,16 @@
 
 ### [Server Machine](https://en.wikipedia.org/wiki/Server_(computing))
 
+* [Motherboard](https://en.wikipedia.org/wiki/Motherboard)
+
+  - [HDD](https://en.wikipedia.org/wiki/Hard_disk_drive)
+
+  - [SSD](https://en.wikipedia.org/wiki/Solid-state_drive)
+
+  - [RAM](https://en.wikipedia.org/wiki/Random-access_memory)
+
+  - [CPU](https://en.wikipedia.org/wiki/Central_processing_unit)
+
 ***
 ***
 
