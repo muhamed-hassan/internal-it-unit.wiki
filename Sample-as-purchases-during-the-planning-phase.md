@@ -1,5 +1,7 @@
 # Sample fucken bloody hell strong hardware for the software that will be developed in the future:
 
+## Servers room is clean well and air conditioned.
+
 ### [Server Machine](https://en.wikipedia.org/wiki/Server_(computing))
 
 * [Motherboard](https://en.wikipedia.org/wiki/Motherboard)
