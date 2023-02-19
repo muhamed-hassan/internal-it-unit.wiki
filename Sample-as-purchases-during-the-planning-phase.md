@@ -1,3 +1,5 @@
+![cloud-internet-services-app-protection-video](https://user-images.githubusercontent.com/17825804/219930788-0b66f96a-f65b-4b9c-a9f9-2208ef1cd27e.jpg)
+
 # Sample fucken bloody hell strong hardware for the software that will be developed in the future:
 
 ## Servers room is clean well and air conditioned.
