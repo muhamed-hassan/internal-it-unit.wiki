@@ -1,3 +1,5 @@
+![yXcuuHCSUCR82Qlh1aSk_Work_smart](https://user-images.githubusercontent.com/17825804/227780865-16622962-abef-4170-a814-d8e258e9bb2e.jpg)
+
 ### Followed Pattern: Human-Resource-Type > Human-Resource-Count
 
 ***
