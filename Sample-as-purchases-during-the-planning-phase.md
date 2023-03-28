@@ -8,9 +8,7 @@
 
 * [Motherboard](https://en.wikipedia.org/wiki/Motherboard)
 
-  - [HDD](https://en.wikipedia.org/wiki/Hard_disk_drive)
-
-  - [SSD](https://en.wikipedia.org/wiki/Solid-state_drive)
+  - [HDD](https://en.wikipedia.org/wiki/Hard_disk_drive) vs. [SSD](https://en.wikipedia.org/wiki/Solid-state_drive)
 
   - [RAM](https://en.wikipedia.org/wiki/Random-access_memory)
 
