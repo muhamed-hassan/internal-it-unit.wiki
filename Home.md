@@ -12,7 +12,7 @@ Use the `hardware-name` to select each item clearly along with its specs, then t
 
 # Construction 🏗 ⚙ of `Internal IT Unit`:
 
-It's recommended to weaponize yourself with those [necessary life skills](https://github.com/muhamed-hassan/safe_planet/wiki/Life-Skills) as much as you can.
+It's recommended to weaponize 🧠 💪 yourself with those [necessary life skills](https://github.com/muhamed-hassan/safe_planet/wiki/Life-Skills) as much as you can.
 
 ### Required titles:
 
