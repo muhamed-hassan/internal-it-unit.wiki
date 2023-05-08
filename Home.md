@@ -14,7 +14,7 @@ Use the `hardware-name` to select each item clearly along with its specs, then t
 
 It's recommended to weaponize 🧠 💪 yourself with those [necessary life skills](https://github.com/muhamed-hassan/safe_planet/wiki/Life-Skills) as much as you can.
 
-**`Education level:`** [bachelor degree](https://en.wikipedia.org/wiki/Bachelor%27s_degree)
+**`Education level:`** [bachelor degree 👨‍💻 👩‍💻 🎓](https://en.wikipedia.org/wiki/Bachelor%27s_degree)
 
 ### Required titles:
 
