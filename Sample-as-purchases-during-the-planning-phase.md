@@ -62,3 +62,8 @@
 ***
 
 ![3b9bc800a25219f92b9e4af143072250-1](https://user-images.githubusercontent.com/17825804/219869307-df1eb915-b612-46df-a056-cb5a6c46a7d6.png)
+
+***
+
+![deals-banner-promo](https://github.com/muhamed-hassan/internal-it-unit/assets/17825804/aa5cbbc6-f337-4433-9924-5a1e746e8045)
+
