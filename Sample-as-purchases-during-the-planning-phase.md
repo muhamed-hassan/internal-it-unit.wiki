@@ -2,7 +2,7 @@
 
 # Sample fucken bloody hell strong hardware for the software that will be developed in the future:
 
-## Servers room is wall-closed, secured, cleaned well and [air conditioned](https://en.wikipedia.org/wiki/Air_conditioning).
+## Servers room is wall-closed, [secured](https://en.wikipedia.org/wiki/Physical_security), cleaned well and [air conditioned](https://en.wikipedia.org/wiki/Air_conditioning).
 
 ### [Server Machine](https://en.wikipedia.org/wiki/Server_(computing))
 
