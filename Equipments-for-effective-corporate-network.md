@@ -38,4 +38,4 @@
 
 **V**
 
-**`Connected Devices`** as Mail-Server 📧, Employees-Laptops 💻, Printers 🖨, and ... etc.
+**`Connected Devices`** as Mail-Server 📧, Employees-Laptops 💻, [Printers 🖨](https://en.wikipedia.org/wiki/Printer_(computing)), and ... etc.
