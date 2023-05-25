@@ -2,6 +2,8 @@
 
 # Sample fucken bloody hell strong hardware for the software that will be developed in the future:
 
+**`FYA:`** [Information privacy](https://en.wikipedia.org/wiki/Information_privacy) and [confidentiality](https://en.wikipedia.org/wiki/Confidentiality) rules are followed, which means those kind of private-data-centers SHOULD be built within a country that will hold a software for its locals NOT in a foreign country. If you understand networking theories a bit, it'll affect on the fucken data transmission across the internet.
+
 ## Servers room is wall-closed, [secured](https://en.wikipedia.org/wiki/Physical_security), cleaned well and [air conditioned](https://en.wikipedia.org/wiki/Air_conditioning).
 
 ### [Server Machine](https://en.wikipedia.org/wiki/Server_(computing))
