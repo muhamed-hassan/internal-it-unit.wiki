@@ -1,4 +1,4 @@
-**Joke 🤣:** Internet is N [Satellites](https://en.wikipedia.org/wiki/Satellite) 🛰 around the fucken [globe 🌍 🌎 🌏](https://en.wikipedia.org/wiki/Earth) and 1 Satellite Receiver 📡 per Country.
+[**`Joke 🤣:`**](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/Bad-examples-of-parents) Internet is N [Satellites](https://en.wikipedia.org/wiki/Satellite) 🛰 around the fucken [globe 🌍 🌎 🌏](https://en.wikipedia.org/wiki/Earth) and 1 Satellite Receiver 📡 per Country.
 
 ***
 
