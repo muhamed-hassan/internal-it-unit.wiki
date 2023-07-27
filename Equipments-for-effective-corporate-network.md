@@ -1,6 +1,6 @@
 ### [`Joke 🤣:`](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/Bad-examples-of-parents) 
 
-* Internet is N [Satellites](https://en.wikipedia.org/wiki/Satellite) 🛰 around the fucken [globe 🌍 🌎 🌏](https://en.wikipedia.org/wiki/Earth) and 1 satellite-receiver 📡 per Country.
+* Internet is N [Satellites](https://en.wikipedia.org/wiki/Satellite) 🛰 around the fucken [globe 🌍 🌎 🌏](https://en.wikipedia.org/wiki/Earth) and 1 satellite-receiver 📡 per country.
 
 * Cellular calls and its related things is implemented in action as N of communication-towers per country for LOCAL communications purposes, and international calls utilizes an extra communication mechanism which is the connected satellites over the earth through the satellite-receiver 📡 itself per country because it have the ability for full duplex communications AKA send/receive utilizing 2 channels for that.
 
