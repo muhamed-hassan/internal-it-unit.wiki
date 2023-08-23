@@ -43,3 +43,10 @@
 **V**
 
 **`Connected Devices`** as Mail-Server 📧, Employees-Laptops 💻, [Printers 🖨](https://en.wikipedia.org/wiki/Printer_(computing)), and ... etc.
+
+***
+
+# Internal network coverage diagram:
+
+![Internal Network Coverage Diagram](https://github.com/muhamed-hassan/internal-it-unit/assets/17825804/bc77285b-8905-4a4c-8c26-cd936a712f61)
+
