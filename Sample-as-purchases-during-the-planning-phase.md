@@ -2,7 +2,7 @@
 
 # Sample fucken bloody hell strong hardware for the software that will be developed in the future:
 
-**`FYA:`** [Information privacy](https://en.wikipedia.org/wiki/Information_privacy) and [confidentiality](https://en.wikipedia.org/wiki/Confidentiality) rules are followed, which means those kind of private-data-centers SHOULD be built within a country that will hold a software for its locals NOT in a foreign country. If you understand networking theories a bit, it'll affect on the fucken data transmission across the [internet](https://en.wikipedia.org/wiki/Internet) beside stealing other countries infrastructure.
+**`FYA:`** [Information privacy](https://en.wikipedia.org/wiki/Information_privacy) and [confidentiality](https://en.wikipedia.org/wiki/Confidentiality) rules are followed, which means those kind of private-[data-center](https://en.wikipedia.org/wiki/Data_center)s SHOULD be built within a country that will hold a software for its locals NOT in a foreign country. If you understand networking theories a bit, it'll affect on the fucken data transmission across the [internet](https://en.wikipedia.org/wiki/Internet) beside stealing other countries infrastructure.
 
 **`FYI:`** [International Privacy Law](https://en.wikipedia.org/wiki/Privacy_law) **AND** [International Information Privacy Law](https://en.wikipedia.org/wiki/Information_privacy_law)
 
