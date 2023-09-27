@@ -9,3 +9,12 @@
 * ... etc 
 
 Just check the people with this mark 🤐. Then you can figure out amazing jokes from their words. Life is full of comedian things because of them.
+
+***
+***
+
+![1200px-Amazon_Web_Services_Logo svg](https://github.com/muhamed-hassan/internal-it-unit/assets/17825804/27305dbd-2d03-4487-a48d-f662dc87ca26)
+
+![gcp](https://github.com/muhamed-hassan/internal-it-unit/assets/17825804/bdad70dc-ea17-4f1d-a346-bd6fba68a5f4)
+
+![Microsoft_Azure-Logo wine_](https://github.com/muhamed-hassan/internal-it-unit/assets/17825804/479aec17-c9fc-4ace-9818-60d9f89d0884)
