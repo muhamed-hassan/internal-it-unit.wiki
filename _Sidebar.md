@@ -4,3 +4,4 @@
 4. [Stock for Employees](https://github.com/muhamed-hassan/internal-it-unit/wiki/Stock-for-Employees)
 5. [Sample as purchases during the planning phase](https://github.com/muhamed-hassan/internal-it-unit/wiki/Sample-as-purchases-during-the-planning-phase)
 6. [Green routers in the future 🤔](https://github.com/muhamed-hassan/internal-it-unit/wiki/Green-routers-in-the-future-%F0%9F%A4%94)
+7. [Possible future moves of human resources](https://github.com/muhamed-hassan/internal-it-unit/wiki/Possible-future-moves-of-Human-resources)
