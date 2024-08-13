@@ -1,8 +1,12 @@
 ![giphy](https://github.com/muhamed-hassan/internal-it-unit/assets/17825804/2fc5df0e-251b-49e7-90f2-a422e892927c)
 
+![333875972-11b6f3f5-8ca9-46ca-9416-2155b585f6e2](https://github.com/user-attachments/assets/9f3345b9-fc04-4dfe-89cd-91f829e66865)
+
+![333875979-caab4be2-af80-4d00-992d-f3c59edc37c0](https://github.com/user-attachments/assets/42782006-b2cf-4dd6-8d6f-ca58a351112e)
+
 ***
 
-[Cloud](https://www.youtube.com/watch?v=2rKKt6ji748) providers as aws, gcp, azure, ... can give you a [paranormal ability](https://github.com/muhamed-hassan/foundation_relational_dbms/wiki/Jokes-section) to have a [production-deployment-syndrome](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki) to do amazing tricks as magician man in the [circus](https://en.wikipedia.org/wiki/Cirque_du_Soleil):
+[**`Cloud`**](https://www.youtube.com/watch?v=2rKKt6ji748) providers as aws, gcp, azure, ... can give you a [paranormal ability](https://github.com/muhamed-hassan/foundation_relational_dbms/wiki/Jokes-section) to have a [production-deployment-syndrome](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki) to do amazing tricks as magician man in the [circus](https://en.wikipedia.org/wiki/Cirque_du_Soleil):
 
 * re-shape the architecture of the built software when your whore have a period issues OR
 
