@@ -14,9 +14,19 @@
 
 * do some amazing unusable unrealistic statistics formulas like machine-learning that has no meaningful name till now 🤔 OR
 
+* migrating the built applications from private-data-centers to cloud-data-centers 🤔 OR
+
+* adding or customizing existing features based on the non-sense opinions of sexy ladies at the sex-shop. why the hell there is no fucken stable end point for any project ??? 🤔 OR
+
+* why naming things using the countryside savage dogs ways => which means using an ununderstandable way of communication with others regardless of their technical level 🤔 OR
+
+* they add zero fucken bullshit AKA no fucken value added at all. a waste of resources 🤔
+
 * ... etc 
 
 Just check the people with this mark 🤐. Then you can figure out amazing jokes from their words. Life is full of comedian things because of them.
+
+**`FYI / FYA:`** **Prophet Mohamed** said since a lot of fucken years in arabic "خاطبوا الناس على قدر عقولهم" => which can be translated in action as communicating your thoughts with others in a [direct simple clean level of the language](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/unusual-vocabularies). just be fucken straight.
 
 ***
 ***
