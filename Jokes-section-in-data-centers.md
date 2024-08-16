@@ -24,6 +24,10 @@
 
 * doing [MVPs](https://en.wikipedia.org/wiki/Minimum_viable_product) just for fun to spend a lot of fake money on **whore parties**, which have no fucken scientific base AKA a bullshit 💩 🤡 🏳️‍🌈 🍾 OR
 
+* adding unjustified tools within the work-process to gain bullshit 💩 as jprofiler, prometheus, grafana, splunk, datadog, ELK stack, ...
+
+* unclear written tasks which are a waste of time, because they invent more meetings for clarification and add more complexity to their agile-shit 💩 process
+
 * why naming things using the countryside savage dogs ways => which means using an ununderstandable way of communication with others regardless of their technical level 🤔 OR
 
 * they add zero fucken bullshit AKA no fucken value added at all. a waste of resources 🤔
