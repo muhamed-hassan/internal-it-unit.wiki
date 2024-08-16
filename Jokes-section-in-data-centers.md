@@ -20,7 +20,7 @@
 
 * adding or customizing existing features based on the non-sense opinions of sexy ladies at the sex-shop. why the hell there is no fucken stable end point for any project ??? 🤔 OR
 
-* giving tasks without legal evidence AKA there is no [project-management](https://en.wikipedia.org/wiki/Project_management) applied to a project at all 🤔 OR
+* giving tasks without legal evidence AKA there is no [project-management](https://en.wikipedia.org/wiki/Project_management) applied to a [project](https://en.wikipedia.org/wiki/Project) at all 🤔 OR
 
 * doing [MVPs](https://en.wikipedia.org/wiki/Minimum_viable_product) just for fun to spend a lot of fake money on **whore parties**, which have no fucken scientific base AKA a bullshit 💩 🤡 🏳️‍🌈 🍾 OR
 
