@@ -36,6 +36,10 @@
 * storing the data and hosting the applications of the developed system outside the country that belong to it which is an illegal act ❌ that shall be punished
   - turning the employees of information technology into data-entry employees which is an illegal act ❌ that is punished by execution
   - trading ❌ in cloud computing certificates
+    - [AWS](https://aws.amazon.com/certification/)
+    - [GCP](https://cloud.google.com/learn/certification)
+    - [AZURE](https://azure.microsoft.com/en-us/resources/training-and-certifications#self-directed-training)
+    - ...
   - cloud-data-centers can handle multiple systems of foreign countries which is an illegal act ❌
   - a country can contain multiple data-centers that belong to the illegal cloud-providers ❌ 
   - cloud-data-centers ❌ considered 
@@ -46,6 +50,7 @@
     - [AWS](https://aws.amazon.com/about-aws/global-infrastructure/regions_az/)
     - [GCP](https://cloud.google.com/compute/docs/regions-zones)
     - [AZURE](https://azure.microsoft.com/en-us/explore/global-infrastructure/geographies)
+    - ...
 
 * they add zero fucken bullshit AKA no fucken value added at all. a waste of resources 🤔
 
