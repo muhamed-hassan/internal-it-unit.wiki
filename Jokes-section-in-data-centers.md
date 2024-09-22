@@ -10,23 +10,20 @@
 
 [**`Cloud`**](https://www.youtube.com/watch?v=2rKKt6ji748) providers as aws, gcp, azure, ... can give you a [paranormal ability](https://github.com/muhamed-hassan/foundation_relational_dbms/wiki/Jokes-section) to have a [production-deployment-syndrome](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki) to do amazing tricks as magician man in the [circus](https://en.wikipedia.org/wiki/Cirque_du_Soleil):
 
-* re-shape the architecture of the built software when your whore have a period issues OR
-
-* may be change the programming language after 10 years of work 😂 to unjustified programming language OR
-
-* do some amazing unusable unrealistic statistics formulas like machine-learning that has no meaningful name till now 🤔 OR
-
-* migrating the built applications from private-data-centers to cloud-data-centers 🤔 OR
-
-* adding or customizing existing features based on the non-sense opinions of sexy ladies at the sex-shop. why the hell there is no fucken stable end point for any project ??? 🤔 OR
+* **modernizing existing apps** as below:
+  - moving from old technologies to new technologies which is mistakenly named as this because there is nothing called old or new because you can use both of them at the time of their release. The proper name is called improvement with proper justification and what i can see in the new version for the new systems. What is done is done, no mother fucker shall touch anything because it affects its stability OR
+  - re-shape the architecture of the built software when your whore have a period issues OR
+  - may be change the programming language after 10 years of work 😂 to unjustified programming language OR
+  - do some amazing unusable unrealistic statistics formulas like machine-learning that has no meaningful name till now 🤔 OR
+  - migrating the built applications from private-data-centers to cloud-data-centers 🤔 OR
+  - adding or customizing existing features based on the non-sense opinions of sexy ladies at the sex-shop. why the hell there is no fucken stable end point for any project ??? 🤔 OR
+  - adding unjustified tools within the work-process to gain bullshit 💩 as jprofiler, prometheus, grafana, splunk, datadog, ELK stack, ... OR
 
 * giving tasks without legal evidence AKA there is no [project-management](https://en.wikipedia.org/wiki/Project_management) applied to a [project](https://en.wikipedia.org/wiki/Project) at all 🤔 OR
 
 * doing [MVPs](https://en.wikipedia.org/wiki/Minimum_viable_product) just for fun to spend a lot of fake money on **whore parties**, which have no fucken scientific base AKA a bullshit 💩 🤡 🏳️‍🌈 🍾 OR
 
-* adding unjustified tools within the work-process to gain bullshit 💩 as jprofiler, prometheus, grafana, splunk, datadog, ELK stack, ...
-
-* unclear written tasks which are a waste of time, because they invent more meetings for clarification and add more complexity to their agile-shit 💩 process
+* unclear written tasks which are a waste of time, because they invent more meetings for clarification and add more complexity to their agile-shit 💩 process 🤔 OR
 
 * why naming things using the countryside savage dogs ways => which means using an ununderstandable way of communication with others regardless of their technical level 🤔 OR
 
