@@ -38,8 +38,8 @@
   - a country can contain multiple data-centers that belong to the illegal cloud-providers ❌ 
   - cloud-data-centers ❌ considered 
     - an illegal existence for data and applications
-    - a waste of energy as unjustified electricity
-    - a waste of land as unjustified stolen piece of land inside the chosen country to have the cloud-data-centers of a certain cloud-provider as AWS for instance
+    - a waste of country's [energy](https://en.wikipedia.org/wiki/Energy) as unjustified [electricity](https://en.wikipedia.org/wiki/Electricity)
+    - a waste of country's land as unjustified stolen piece of land inside the chosen country to have the cloud-data-centers of a certain cloud-provider as AWS for instance
 
 * they add zero fucken bullshit AKA no fucken value added at all. a waste of resources 🤔
 
