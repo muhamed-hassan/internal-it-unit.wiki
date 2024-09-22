@@ -35,6 +35,7 @@
 
 * storing the data and hosting the applications of the developed system outside the country that belong to it which is an illegal act ❌ that shall be punished
   - turning the employees of information technology into data-entry employees which is an illegal act ❌ that is punished by execution
+  - trading ❌ in cloud computing certificates
   - cloud-data-centers can handle multiple systems of foreign countries which is an illegal act ❌
   - a country can contain multiple data-centers that belong to the illegal cloud-providers ❌ 
   - cloud-data-centers ❌ considered 
