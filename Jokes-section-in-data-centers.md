@@ -13,14 +13,15 @@
 ### Some of the [corruption 💩 🏳️‍🌈](https://en.wikipedia.org/wiki/Corruption) cases in [software development industry](https://en.wikipedia.org/wiki/Software_development) globally 🌍:
 
 * **modernizing an existing system** that follows [`the approach of thieves 💩`](https://en.wikipedia.org/wiki/Software_modernization) as below:
-  - moving from old technologies to new technologies which is mistakenly named as this because there is nothing called old or new because you can use both of them at the time of their release. The proper name is called improvement with proper justification and what i can see in the new version for the new systems. What is done is done, no mother fucker shall touch anything because it affects its stability OR
-  - re-shape the architecture of the built software when your whore have a period issues OR
-  - may be change the programming language after 10 years of work 😂 to unjustified programming language OR
-  - do some amazing unusable unrealistic statistics formulas like machine-learning that has no meaningful name till now 🤔 OR
-  - migrating the built applications from private-data-centers to cloud-data-centers 🤔 OR
-  - adding or customizing existing features based on the non-sense opinions of sexy ladies at the sex-shop. why the hell there is no fucken stable end point for any project ??? 🤔 OR
-  - adding unjustified tools within the work-process to gain bullshit 💩 as jprofiler, prometheus, grafana, splunk, datadog, ELK stack, ... OR
+  - moving from old technologies to new technologies which is mistakenly named as this because there is nothing called old or new because you can use both of them at the time of their release. The proper name is called improvement with proper justification and what i can see in the new version for the new systems. What is done is done, no mother fucker shall touch anything because it affects its stability
+  - re-shape the architecture of the built software when your whore have a period issues
+  - may be change the programming language after 10 years of work 😂 to unjustified programming language
+  - do some amazing unusable unrealistic statistics formulas like machine-learning that has no meaningful name till now 🤔
+  - migrating the built applications from private-data-centers to cloud-data-centers 🤔
+  - adding or customizing existing features based on the non-sense opinions of sexy ladies at the sex-shop. why the hell there is no fucken stable end point for any project ???
+  - adding unjustified tools within the work-process to gain bullshit 💩 as jprofiler, prometheus, grafana, splunk, datadog, ELK stack, ...
   - polishing 🍅 the unpleasant UI 💩 of the system by adding some 💩 colors that is not based on [UI/UX](https://en.wikipedia.org/wiki/User_experience_design) or adding more complexity of how the user should get its service done. besides collecting unnecessary data to get the job done. Why the fuck they do not follow [KISS principle](https://en.wikipedia.org/wiki/KISS_principle) for instance
+  - having [thugs](https://en.wikipedia.org/wiki/Attention_deficit_hyperactivity_disorder) on the project who do not know how to read or write with fake graduation certificates, just to re-cycle the fake money into the local economy 
 
 * giving tasks without legal evidence AKA there is no [project-management](https://en.wikipedia.org/wiki/Project_management) applied to a [project](https://en.wikipedia.org/wiki/Project) at all 🤔 OR
 
