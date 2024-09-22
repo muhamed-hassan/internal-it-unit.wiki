@@ -18,6 +18,7 @@
   - migrating the built applications from private-data-centers to cloud-data-centers 🤔 OR
   - adding or customizing existing features based on the non-sense opinions of sexy ladies at the sex-shop. why the hell there is no fucken stable end point for any project ??? 🤔 OR
   - adding unjustified tools within the work-process to gain bullshit 💩 as jprofiler, prometheus, grafana, splunk, datadog, ELK stack, ... OR
+  - polishing 🍅 the unpleasant UI 💩 of the system by adding some 💩 colors that is not based on [UI/UX](https://en.wikipedia.org/wiki/User_experience_design) or adding more complexity of how the user should get its service done. besides collecting unnecessary data to get the job done. Why the fuck they do not follow [KISS principle](https://en.wikipedia.org/wiki/KISS_principle) for instance
 
 * giving tasks without legal evidence AKA there is no [project-management](https://en.wikipedia.org/wiki/Project_management) applied to a [project](https://en.wikipedia.org/wiki/Project) at all 🤔 OR
 
