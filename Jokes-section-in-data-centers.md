@@ -46,7 +46,7 @@
     - an illegal existence for data and applications
     - [stealing](https://www.dictionary.com/browse/steal) country's [energy](https://en.wikipedia.org/wiki/Energy) as unjustified [electricity](https://en.wikipedia.org/wiki/Electricity)
     - [stealing](https://www.dictionary.com/browse/steal) country's land as unjustified stolen piece of land inside the chosen country to have the cloud-data-centers of a certain cloud-provider as AWS for instance
-  - polluted locations on the earth via [hindus creatures](https://github.com/muhamed-hassan/ai-the-eighth-wonder-of-the-world/wiki/Wonders-of-AI#hindus-creatures-who-eat-and-drink-shit--) and similar thugs
+  - polluted ☠ locations on the earth via [hindus creatures](https://github.com/muhamed-hassan/ai-the-eighth-wonder-of-the-world/wiki/Wonders-of-AI#hindus-creatures-who-eat-and-drink-shit--) and similar thugs
     - [AWS](https://aws.amazon.com/about-aws/global-infrastructure/regions_az/)
     - [GCP](https://cloud.google.com/compute/docs/regions-zones)
     - [AZURE](https://azure.microsoft.com/en-us/explore/global-infrastructure/geographies)
