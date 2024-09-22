@@ -35,7 +35,7 @@
 
 * storing the data and hosting the applications of the developed system outside the country that belong to it which is an illegal act ❌ that shall be punished
   - turning the employees of information technology into data-entry employees which is an illegal act ❌ that is punished by execution
-  - trading ❌ in cloud computing certificates
+  - trading ❌ in cloud computing certificates while there is no more fucken knowledge needed than that the taught inside the governmental universities globally, consider teaching [OS](https://en.wikipedia.org/wiki/Operating_system) at the current situation globally, then you'll have 2 paths, whether you go for [linux-servers administration](https://github.com/muhamed-hassan/faculty_of_engineering/wiki/Linux-server-system-administration-theories) or [windows-servers administration](https://github.com/muhamed-hassan/faculty_of_engineering/wiki/Windows-server-system-administration-theories)
     - [AWS](https://aws.amazon.com/certification/)
     - [GCP](https://cloud.google.com/learn/certification)
     - [AZURE](https://azure.microsoft.com/en-us/resources/training-and-certifications#self-directed-training)
