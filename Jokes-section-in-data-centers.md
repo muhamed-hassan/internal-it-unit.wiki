@@ -30,6 +30,8 @@
 
 * why naming things using the countryside savage dogs ways => which means using an ununderstandable way of communication with others regardless of their technical level 🤔 OR
 
+* applying [SAAS theory](https://en.wikipedia.org/wiki/Software_as_a_service) AKA the product model ☠ 💩 🏳️‍🌈 🛡 ⚠ 🚫 ❌ of whores, not the correct one ✅ which is the automation of verified ✅ manual-paper-system to paperless one 🤔 OR
+
 * they add zero fucken bullshit AKA no fucken value added at all. a waste of resources 🤔
 
 * ... etc 
