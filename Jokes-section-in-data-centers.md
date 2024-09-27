@@ -4,6 +4,10 @@
 
 ![333875979-caab4be2-af80-4d00-992d-f3c59edc37c0](https://github.com/user-attachments/assets/42782006-b2cf-4dd6-8d6f-ca58a351112e)
 
+![cloud-computing-4199287-f346729f8f574000a3058b9ad69e9a41](https://github.com/user-attachments/assets/0c1230e0-8bca-430a-84c8-eb75a203dd74)
+
+![Cloud-Computing](https://github.com/user-attachments/assets/237afca4-6654-439a-844a-d4b8e822a4b4)
+
 ***
 
 # Catastrophic actions in 21st century:
