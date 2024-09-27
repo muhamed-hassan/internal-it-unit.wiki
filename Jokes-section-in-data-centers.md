@@ -124,6 +124,10 @@ Just check the people with this mark 🤐. Then you can figure out amazing jokes
 
 ![wcakqj3klfy01](https://github.com/user-attachments/assets/7f4ae69a-b59f-43d0-8f61-748302a648fa)
 
+![FQsOu9TVkAExWzc](https://github.com/user-attachments/assets/10fc01ca-d1b5-4d01-95c9-b3e7a355775e)
+
+![zits](https://github.com/user-attachments/assets/149c1acd-cdb7-4084-8ac2-069ca34923c1)
+
 ***
 ***
 
