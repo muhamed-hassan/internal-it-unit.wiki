@@ -8,6 +8,8 @@
 
 ![Cloud-Computing](https://github.com/user-attachments/assets/237afca4-6654-439a-844a-d4b8e822a4b4)
 
+![mcn_cloud_providers fw](https://github.com/user-attachments/assets/7baec845-eb1d-432a-86a8-1cc4c80ffd84)
+
 ***
 
 # Catastrophic actions in 21st century:
@@ -67,7 +69,7 @@ Just check the people with this mark 🤐. Then you can figure out amazing jokes
 ***
 ***
 
-# Samples of fucken cloud providers globally:
+# [Samples of fucken cloud providers globally:](https://en.wikipedia.org/wiki/Cloud-computing_comparison)
 
 ![1200px-Amazon_Web_Services_Logo svg](https://github.com/muhamed-hassan/internal-it-unit/assets/17825804/27305dbd-2d03-4487-a48d-f662dc87ca26)
 
