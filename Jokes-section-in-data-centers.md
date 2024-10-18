@@ -105,6 +105,8 @@ Just check the people with this mark 🤐. Then you can figure out amazing jokes
 
 ![Tencent_Cloud_Logo svg](https://github.com/user-attachments/assets/2940b405-ddb5-4eb5-b856-0336d1dc75fe)
 
+![Screen_Shot_2020_01_14_at_11 10 20_AM](https://github.com/user-attachments/assets/daaa9d39-8ce9-434b-9207-5cc4cdfbbf30)
+
 ***
 ***
 
