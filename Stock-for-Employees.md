@@ -1,6 +1,6 @@
 # [Desktop computers](https://en.wikipedia.org/wiki/Desktop_computer)
   - Specifications of each group of computers are planned per title
-    - Preferred model: [Dell](https://en.wikipedia.org/wiki/Dell)
+    - Preferred brand: [Dell](https://en.wikipedia.org/wiki/Dell)
     - Specifications means focusing on:
       - [RAM](https://en.wikipedia.org/wiki/Random-access_memory), [CPU](https://en.wikipedia.org/wiki/Central_processing_unit), Disk storage ([SSD type](https://en.wikipedia.org/wiki/Solid-state_drive))
   - `Used ones` shall be sold 💰 as [scrap](https://en.wikipedia.org/wiki/Scrap)
