@@ -1,18 +1,16 @@
-# [Laptops 💻](https://en.wikipedia.org/wiki/Laptop) 
-  - Specifications of each group of laptops are planned per title
-    - Preferred models:
-      - [Dell](https://en.wikipedia.org/wiki/Dell),
-      - [HP](https://en.wikipedia.org/wiki/Hewlett-Packard),
-      - [Lenovo](https://en.wikipedia.org/wiki/Lenovo)
+# [Desktop computers](https://en.wikipedia.org/wiki/Desktop_computer)
+  - Specifications of each group of computers are planned per title
+    - Preferred model: [Dell](https://en.wikipedia.org/wiki/Dell)
     - Specifications means focusing on:
       - [RAM](https://en.wikipedia.org/wiki/Random-access_memory), [CPU](https://en.wikipedia.org/wiki/Central_processing_unit), Disk storage ([SSD type](https://en.wikipedia.org/wiki/Solid-state_drive))
   - `Used ones` shall be sold 💰 as [scrap](https://en.wikipedia.org/wiki/Scrap)
 
-![81cboand1tL](https://user-images.githubusercontent.com/17825804/233281699-ce00401b-4289-423e-ac4a-2312a537c9f2.jpg)
+![se2422h_cfp_00030lf090_bk](https://github.com/muhamed-hassan/necessary-information-technology-to-kids/assets/17825804/0ad4a558-86a9-479b-83f9-962312ffcc8a)
 
-***
-***
+![7000_1](https://github.com/user-attachments/assets/4a70a351-354e-4535-a66e-a42f13803905)
 
-# [Earphones 🎧](https://en.wikipedia.org/wiki/Headphones#Ear-fitting_headphones)
+![263455515-820c1c0b-3a98-467b-a973-acf0e01c995a](https://github.com/user-attachments/assets/c877142c-7f18-4fb2-88b1-82de61b82207)
 
-![earphone-for-spice-boss-m-5377-handsfree-in-ear-headphone-white-maxbhi-1-0-1](https://user-images.githubusercontent.com/17825804/233281826-91fe92f9-58e4-4638-af9c-faa3ac999d5c.jpg)
+![dell-slim-wired-keyboard-original-used-kimo-store-1](https://github.com/user-attachments/assets/81cbbf0b-deaa-430e-a715-fef5b4e29cc9)
+
+![81qvlpWgapL _AC_SL1500_](https://github.com/user-attachments/assets/9293037a-4c39-445e-a2cb-1bc06f40d051)
