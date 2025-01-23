@@ -30,4 +30,5 @@ It's recommended to weaponize 🧠 💪 yourself with those [necessary life skil
 ***
 ***
 
-![the_dark_knight_by_jasric_d985yn3-414w-2x](https://github.com/user-attachments/assets/bfc30937-5636-47c5-b441-519746e4f253)
+![The-classic-Batman-logo-in-bright-yellow-and-black-HD-wallpaper](https://github.com/user-attachments/assets/84748ff9-24ff-452c-8df8-a9703f3ed3a7)
+
