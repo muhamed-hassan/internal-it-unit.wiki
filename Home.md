@@ -26,3 +26,8 @@ It's recommended to weaponize 🧠 💪 yourself with those [necessary life skil
   - [Mail 📧 server](https://en.wikipedia.org/wiki/Microsoft_Exchange_Server)
 
 * (Junior | Senior) [Network Engineer](https://en.wikipedia.org/wiki/Network_administrator) 
+
+***
+***
+
+![the_dark_knight_by_jasric_d985yn3-414w-2x](https://github.com/user-attachments/assets/bfc30937-5636-47c5-b441-519746e4f253)
