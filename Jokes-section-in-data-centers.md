@@ -68,6 +68,9 @@
 
 * they add zero fucken bullshit AKA no fucken value added at all. a waste of resources 🤔
 
+* Stealing money under the cover of discarding quality of work as performance considerations, duplicating written code without coordinating with the teammates, inventing the wheel without reusing the existing stuff in an optimal manner, ... etc.
+  - Note that the software shall be written once in a reliable efficient usable manner.
+
 * ... etc 
 
 Just check the people with this mark 🤐. Then you can figure out amazing jokes from their words. Life is full of comedian things because of them.
