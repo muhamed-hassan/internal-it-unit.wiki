@@ -68,8 +68,8 @@
 
 * they add zero fucken bullshit AKA no fucken value added at all. a waste of resources 🤔
 
-* Stealing money under the cover of discarding quality of work as performance considerations, duplicating written code without coordinating with the teammates, inventing the wheel without reusing the existing stuff in an optimal manner, ... etc.
-  - Note that the software shall be written once in a reliable efficient usable manner.
+* stealing money under the cover of discarding quality of work as performance considerations, duplicating written code without coordinating with the teammates, inventing the wheel without reusing the existing stuff in an optimal manner, ... etc.
+  - note that the software shall be written once in a reliable efficient usable manner.
 
 * ... etc 
 
