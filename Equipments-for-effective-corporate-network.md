@@ -52,3 +52,9 @@
 
 ![Internal Network Coverage Diagram](https://github.com/muhamed-hassan/internal-it-unit/assets/17825804/bc77285b-8905-4a4c-8c26-cd936a712f61)
 
+***
+***
+
+It's nice to read a bit about the bullshit 💩 of countryside savage dogs ☠ 🏳️‍🌈 🛡 ⚠ 🚫 ❌.
+
+Why the hell, they made switches from the beginning instead of manufacturing access points !!!???
