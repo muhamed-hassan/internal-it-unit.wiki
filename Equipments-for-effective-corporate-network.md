@@ -55,6 +55,6 @@
 ***
 ***
 
-It's nice to read a bit about the bullshit 💩 of countryside savage dogs ☠ 🏳️‍🌈 🛡 ⚠ 🚫 ❌.
+It's nice to [read a bit 🤣 😱 🤪 🤐 🤓 😾 🤡](https://github.com/muhamed-hassan/internal-it-unit/wiki/Jokes-in-choosing-office-network-equipments) about the bullshit 💩 of countryside savage dogs ☠ 🏳️‍🌈 🛡 ⚠ 🚫 ❌.
 
 Why the hell, they made switches from the beginning instead of manufacturing access points !!!???
