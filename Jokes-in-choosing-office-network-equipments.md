@@ -1,3 +1,5 @@
+![SecretsofElephants3-photo](https://github.com/user-attachments/assets/55812ac5-4a42-4d6c-80e7-9b0f7526e967)
+
 # invention of countryside savage dogs
 
 ![servers-unified-computing-r-series-racks](https://github.com/user-attachments/assets/b59b4fa6-f275-47eb-b8c4-c5ba3e765eb0)
