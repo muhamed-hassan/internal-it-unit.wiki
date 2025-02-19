@@ -13,4 +13,7 @@
 ***
 ***
 
-# why this option is not used !!!???
+# why this option is not used "ACCESS POINT" !!!???
+
+![wifi7-ap-400x400](https://github.com/user-attachments/assets/e2aa95d2-f8e7-4fa3-ad59-87a8d932629e)
+
