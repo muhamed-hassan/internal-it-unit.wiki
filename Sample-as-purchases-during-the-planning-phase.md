@@ -21,7 +21,7 @@
 ***
 ***
 
-![DataCenter_HeroOption2](https://user-images.githubusercontent.com/17825804/219869199-9631cb22-3987-4119-ac61-e92e71f1fe1f.jpg)
+![Data_center6](https://user-images.githubusercontent.com/17825804/219598631-5c389974-1caf-4bc8-8f8f-5a374abd1fe5.jpg)
 
 ***
 
