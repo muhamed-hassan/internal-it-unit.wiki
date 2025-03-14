@@ -23,3 +23,11 @@
 * [VMware vSphere Essentials](https://drive.google.com/file/d/14epRyCWBX7lDsYkZZ4zLK9nq6nZbPc_y/view?usp=sharing)
 
 ![Windows-Server-1](https://github.com/user-attachments/assets/8dc22012-4145-4897-8693-85e4781e65c6)
+
+![exchange-server](https://github.com/user-attachments/assets/89860b4a-846d-4caf-85d9-ed59d6976c22)
+
+![Outlook](https://github.com/user-attachments/assets/2e138914-9af7-4214-b18f-2e3ae4c5eb70)
+
+![Active-directory-federation-services-microsoft-off](https://github.com/user-attachments/assets/567114eb-b0c4-4dcb-80b9-8e60a7d78719)
+
+
