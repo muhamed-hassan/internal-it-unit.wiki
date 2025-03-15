@@ -1,3 +1,5 @@
+![paris-skyline-with-eiffel-tower-on-a-sunny-day-wide-royalty-free-image](https://github.com/user-attachments/assets/f0d74fd2-fc42-49f8-af69-720cce077bc8)
+
 # [Desktop computers](https://en.wikipedia.org/wiki/Desktop_computer)
   - Specifications of each group of computers are planned per title
     - Preferred brand: [Dell](https://en.wikipedia.org/wiki/Dell)
