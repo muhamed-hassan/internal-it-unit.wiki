@@ -21,7 +21,7 @@
 
 * [End-user Computer Security - wikibook](https://en.wikibooks.org/wiki/End-user_Computer_Security/Preliminaries)
 
-* [Microsoft Outlook](https://en.wikipedia.org/wiki/Microsoft_Outlook)
+* [Microsoft Outlook - wiki](https://en.wikipedia.org/wiki/Microsoft_Outlook)
 
 * VMware
   - [VMware Cookbook](https://github.com/user-attachments/files/18569508/VMwareCookbook.pdf)
