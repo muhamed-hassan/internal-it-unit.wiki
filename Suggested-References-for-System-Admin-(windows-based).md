@@ -13,7 +13,8 @@
   - [Microsoft.Windows.Server.2008.The.Complete.Reference](https://drive.google.com/file/d/1C0D3UpWJjp_pPJiQ34EiWfaUTlM51YiX/view?usp=share_link)
   - [Windows Server Administration Fundamentals](https://drive.google.com/file/d/1RKRlvBDDUAF_PwSE06NK7fxtEjUSoFRU/view?usp=share_link)
 
-* [Mastering Microsoft Exchange Server](https://drive.google.com/file/d/1qrFEbUbM-lJZyuS9HCQsrU1hRr3eDqVC/view?usp=share_link)
+* [Microsoft Exchange Server](https://en.wikipedia.org/wiki/Microsoft_Exchange_Server)
+  - [Mastering Microsoft Exchange Server](https://drive.google.com/file/d/1qrFEbUbM-lJZyuS9HCQsrU1hRr3eDqVC/view?usp=share_link)
 
 * [Active Directory](https://en.wikipedia.org/wiki/Active_Directory)
   - [Mastering Active Directory for Windows Server](https://github.com/muhamed-hassan/internal-it-unit/files/10740962/Mastering.Active.Directory.for.Windows.Server.pdf)
