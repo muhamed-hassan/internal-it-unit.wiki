@@ -24,7 +24,7 @@
 
 [**`Cloud`**](https://www.youtube.com/watch?v=2rKKt6ji748) providers as aws, gcp, azure, ... can give you a [paranormal ability](https://github.com/muhamed-hassan/foundation_relational_dbms/wiki/Jokes-section) to have a [production-deployment-syndrome](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki) to do amazing tricks as magician man in the [circus](https://en.wikipedia.org/wiki/Cirque_du_Soleil):
 
-### Some of the [corruption 💩 🏳️‍🌈](https://en.wikipedia.org/wiki/Corruption) cases in [software development industry](https://en.wikipedia.org/wiki/Software_development) globally 🌍, besides they're considered the root cause 😿 behind the [service downtime 🖕](https://en.wikipedia.org/wiki/Downtime):
+### Some of the [corruption 💩 🏳️‍🌈](https://en.wikipedia.org/wiki/Corruption) cases in [information technology industry](https://en.wikipedia.org/wiki/Information_technology) globally 🌍, besides they're considered the root cause 😿 behind the [service downtime 🖕](https://en.wikipedia.org/wiki/Downtime):
 
 * **modernizing an existing system** that follows [`the approach of thieves 💩`](https://en.wikipedia.org/wiki/Software_modernization) as below:
   - moving from old technologies to new technologies which is mistakenly named as this because there is nothing called old or new because you can use both of them at the time of their release. The proper name is called improvement with proper justification and what i can see in the new version for the new systems. What is done is done, no mother fucker shall touch anything because it affects its stability
