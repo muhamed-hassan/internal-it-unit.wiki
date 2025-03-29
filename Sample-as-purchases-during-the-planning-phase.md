@@ -21,10 +21,6 @@
 ***
 ***
 
-![Data_center6](https://user-images.githubusercontent.com/17825804/219598631-5c389974-1caf-4bc8-8f8f-5a374abd1fe5.jpg)
-
-***
-
 ![server-150619_1280](https://user-images.githubusercontent.com/17825804/219869220-4a23866e-74e4-47c5-a170-43ee621b4be3.png)
 
 ***
