@@ -1,7 +1,6 @@
 # Hint:
 
-You can use those [**`instructions`**](https://github.com/muhamed-hassan/safe_planet/wiki/Notes-for-Self-Study-During-the-University-Phase#find-the-proper-specs-for-your-needs-in-the-local-market-via-information-technology-malls) to achieve the same target.
-
+You can use those [**`instructions`**](https://github.com/muhamed-hassan/l2-of-information-technology/wiki/How-to-do-shopping-from-the-nearest-information-technology-mall) to achieve the same target.
 
 ***
 ***
