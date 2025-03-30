@@ -44,4 +44,11 @@
 
 ![Active-directory-federation-services-microsoft-off](https://github.com/user-attachments/assets/567114eb-b0c4-4dcb-80b9-8e60a7d78719)
 
+***
+
+# How to connect from your machine into a remote one that has windows-server OS installed:
+
+![image x](https://github.com/user-attachments/assets/bb352273-7b76-468a-9fa4-047e12ee6d74)
+
+![image y](https://github.com/user-attachments/assets/0ab723aa-9f18-4a4f-a2d8-0823da8e8e67)
 
