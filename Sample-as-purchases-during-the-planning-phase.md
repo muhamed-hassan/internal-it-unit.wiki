@@ -1,5 +1,7 @@
 ![cloud-internet-services-app-protection-video](https://user-images.githubusercontent.com/17825804/219930788-0b66f96a-f65b-4b9c-a9f9-2208ef1cd27e.jpg)
 
+![shutterstock_2306905653-scaled](https://github.com/user-attachments/assets/775e4f64-610b-4f43-9047-9c1693381293)
+
 # Sample fucken bloody hell strong hardware for the software that will be developed in the future:
 
 **`FYA:`** [Information privacy](https://en.wikipedia.org/wiki/Information_privacy) and [confidentiality](https://en.wikipedia.org/wiki/Confidentiality) rules are followed, which means those kind of private-[data-center](https://en.wikipedia.org/wiki/Data_center)s SHOULD be built within a country that will hold a software for its locals NOT in a foreign country. If you understand networking theories a bit, it'll affect on the fucken data transmission across the [internet](https://en.wikipedia.org/wiki/Internet) beside stealing other countries infrastructure.
