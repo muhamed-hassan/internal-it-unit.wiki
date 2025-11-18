@@ -71,6 +71,18 @@
 * stealing money under the cover of [discarding quality of work ☠ 💩 🏳️‍🌈 🛡 ⚠ 🚫 ❌](https://en.wikipedia.org/wiki/Technical_debt) as performance considerations, duplicating written code without coordinating with the teammates, inventing the wheel without reusing the existing stuff in an optimal manner, ... etc.
   - note that the software shall be written once in a reliable efficient usable manner.
 
+* introducing the term of [software bug ☠ 💩 🏳️‍🌈 🛡 ⚠ 🚫 ❌](https://en.wikipedia.org/wiki/Software_bug) 
+
+* bad ☠ agile technical practices 🏳️‍🌈
+  - bad team setup:
+    - [cross functional team](https://en.wikipedia.org/wiki/Cross-functional_team)
+    - [distributed team](https://en.wikipedia.org/wiki/Virtual_team)
+  - [daily stand-up / daily scrum](https://en.wikipedia.org/wiki/Stand-up_meeting)
+  - [pair programming](https://en.wikipedia.org/wiki/Pair_programming)
+  - [retrospective](https://en.wikipedia.org/wiki/Retrospective)
+  - [test-driven development](https://en.wikipedia.org/wiki/Test-driven_development) (TDD)
+  - ... etc
+
 * ... etc 
 
 Just check the people with this mark 🤐. Then you can figure out amazing jokes from their words. Life is full of comedian things because of them.
