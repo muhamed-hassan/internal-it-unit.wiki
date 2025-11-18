@@ -81,6 +81,7 @@
   - [pair programming](https://en.wikipedia.org/wiki/Pair_programming)
   - [retrospective](https://en.wikipedia.org/wiki/Retrospective)
   - [test-driven development](https://en.wikipedia.org/wiki/Test-driven_development) (TDD)
+  - [DevOps culture](https://en.wikipedia.org/wiki/Continuous_integration) 
   - ... etc
 
 * ... etc 
