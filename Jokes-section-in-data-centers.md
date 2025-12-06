@@ -73,6 +73,8 @@
 
 * introducing the term of [software bug ☠ 💩 🏳️‍🌈 🛡 ⚠ 🚫 ❌](https://en.wikipedia.org/wiki/Software_bug) 
 
+* introducing the term of [technical debt ☠ 💩 🏳️‍🌈 🛡 ⚠ 🚫 ❌](https://en.wikipedia.org/wiki/Technical_debt)
+
 * bad ☠ agile technical practices 🏳️‍🌈
   - bad team setup:
     - [cross functional team](https://en.wikipedia.org/wiki/Cross-functional_team)
