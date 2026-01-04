@@ -1,5 +1,3 @@
-# [Cloud computing comparison](https://en.wikipedia.org/wiki/Cloud-computing_comparison)
-
 ![1200px-Amazon_Web_Services_Logo svg](https://github.com/muhamed-hassan/internal-it-unit/assets/17825804/27305dbd-2d03-4487-a48d-f662dc87ca26)
 
 ![gcp](https://github.com/muhamed-hassan/internal-it-unit/assets/17825804/bdad70dc-ea17-4f1d-a346-bd6fba68a5f4)
