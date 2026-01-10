@@ -20,6 +20,16 @@
 
 ***
 
+No need to use [CLOUD ☁️](https://www.youtube.com/watch?v=9ORknPCFBCM) providers (aws, azure, gcp, ...) 🏳️‍🌈 🏴‍☠️ 🤠 💩 👎 🍻 🎰 🏩 📽 🎥 🎞 🚽 because of the below reasons:
+
+1. [Data governance](https://en.wikipedia.org/wiki/Data_governance) and [privacy](https://en.wikipedia.org/wiki/Privacy) purposes.
+
+2. Turning the `System Admins [Linux Based]` and `System Admins [Windows Based]` into _data entry ☠ employees 😥 😡 🤬_ which is unethical act.
+
+3. Data is stored in another country (piece from their land) which means stealing its underlying infrastructure where the servers are located besides unjustified electricity consumption. Beside its a people's data which shall be stored within its own country with its own data centers within the same land. ONLY private data centers shall be used besides it will be cost effective and `System admins [Linux based]` and `System Admins [Windows Based]` will have a full control.
+
+***
+
 # Catastrophic actions in 21st century:
 
 [**`Cloud`**](https://www.youtube.com/watch?v=2rKKt6ji748) providers as aws, gcp, azure, ... can give you a [paranormal ability](https://github.com/muhamed-hassan/foundation_relational_dbms/wiki/Jokes-section) to have a [production-deployment-syndrome](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki) to do amazing tricks as magician man in the [circus](https://en.wikipedia.org/wiki/Cirque_du_Soleil):
