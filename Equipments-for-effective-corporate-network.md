@@ -1,4 +1,4 @@
-![thumb-1920-833976](https://github.com/user-attachments/assets/1e344d05-e3bf-47a1-8852-b745f1c08861)
+![373945508-92b74243-d1dd-4fd5-9113-a10c2ae67e55](https://github.com/user-attachments/assets/5f957e16-db25-417b-9e3e-9dd812d10e9f)
 
 ### [`Joke 🤣:`](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/Bad-examples-of-parents) 
 
