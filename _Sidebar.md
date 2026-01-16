@@ -1,7 +1,11 @@
-1. [Suggested references](https://github.com/muhamed-hassan/internal-it-unit/wiki/Suggested-References)
-2. [Human resources planning](https://github.com/muhamed-hassan/internal-it-unit/wiki/Human-Resources-Planning)
-3. [Equipments for effective corporate network](https://github.com/muhamed-hassan/internal-it-unit/wiki/Equipments-for-effective-corporate-network)
-4. [Stock for employees](https://github.com/muhamed-hassan/internal-it-unit/wiki/Stock-for-Employees)
-5. [Sample as purchases during the planning phase](https://github.com/muhamed-hassan/internal-it-unit/wiki/Sample-as-purchases-during-the-planning-phase)
-6. [Green routers in the future 🤔](https://github.com/muhamed-hassan/internal-it-unit/wiki/Green-routers-in-the-future-%F0%9F%A4%94)
-7. [Possible future moves of human resources](https://github.com/muhamed-hassan/internal-it-unit/wiki/Possible-future-moves-of-Human-resources)
+* [Suggested references](https://github.com/muhamed-hassan/internal-it-unit/wiki/Suggested-References)
+
+* [Human resources planning](https://github.com/muhamed-hassan/internal-it-unit/wiki/Human-Resources-Planning)
+
+* [Equipments for effective corporate network](https://github.com/muhamed-hassan/internal-it-unit/wiki/Equipments-for-effective-corporate-network)
+
+* [Stock for employees](https://github.com/muhamed-hassan/internal-it-unit/wiki/Stock-for-Employees)
+
+* [Sample as purchases during the planning phase](https://github.com/muhamed-hassan/internal-it-unit/wiki/Sample-as-purchases-during-the-planning-phase)
+
+* [Possible future moves of human resources](https://github.com/muhamed-hassan/internal-it-unit/wiki/Possible-future-moves-of-Human-resources)
