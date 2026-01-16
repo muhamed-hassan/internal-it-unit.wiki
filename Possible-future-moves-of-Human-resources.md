@@ -59,4 +59,5 @@
 ***
 ***
 
-Used [**`reference`**](https://github.com/muhamed-hassan/safe_planet/wiki/Possible-future-moves-of-Human-resources). 
+![402325897-f07e66eb-2c2a-42bb-bd64-5ca3cd8ffbc3](https://github.com/user-attachments/assets/92aa7444-4624-4421-83d8-72a1246bd2cf)
+
