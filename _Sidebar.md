@@ -1,4 +1,7 @@
 * [Suggested references](https://github.com/muhamed-hassan/internal-it-unit/wiki/Suggested-References)
+  - [Help desk](https://github.com/muhamed-hassan/internal-it-unit/wiki/Suggested-References-for-Help-Desk)
+  - [System admin (windows based)](https://github.com/muhamed-hassan/internal-it-unit/wiki/Suggested-References-for-System-Admin-(windows-based))
+  - [Network engineer](https://github.com/muhamed-hassan/computer-networks)
 
 * [Human resources planning](https://github.com/muhamed-hassan/internal-it-unit/wiki/Human-Resources-Planning)
 
