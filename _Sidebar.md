@@ -1,8 +1,9 @@
 * Suggested references:
   - [Help desk](https://github.com/muhamed-hassan/internal-it-unit/wiki/Suggested-References-for-Help-Desk)
-  - [System admin (windows based)](https://github.com/muhamed-hassan/internal-it-unit/wiki/Suggested-References-for-System-Admin-(windows-based))
   - [Network engineer](https://github.com/muhamed-hassan/computer-networks)
-  - [System admin (windows based) - `Oriented towards software development`](https://github.com/muhamed-hassan/internal-it-unit/wiki/Suggested-references-for-system-admins-%5BWindows-based%5D-%E2%80%90-Oriented-towards-software-development)
+  - Windows OS administration:
+    - [To work in IT unit](https://github.com/muhamed-hassan/internal-it-unit/wiki/Suggested-References-for-System-Admin-(windows-based))
+    - [To work in software development unit](https://github.com/muhamed-hassan/internal-it-unit/wiki/Suggested-references-for-system-admins-%5BWindows-based%5D-%E2%80%90-Oriented-towards-software-development)
 
 * [Human resources planning](https://github.com/muhamed-hassan/internal-it-unit/wiki/Human-Resources-Planning)
 
